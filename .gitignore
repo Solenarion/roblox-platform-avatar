@@ -1,0 +1,8 @@
+assets/block.b64
+__pycache__/
+*.fbx
+*.rbxl*
+*.wav
+*.mp3
+*.env
+block.json

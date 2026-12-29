@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Platform Avatar"
+  short_description: "Maak en test draagbare R15-avatars voor Roblox"
+  default_prompt: "Gebruik $roblox-platform-avatar om van mijn referentie een originele R15-avatar te maken. Test eerst lokaal."
